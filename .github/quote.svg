@@ -43,8 +43,8 @@
   <circle cx="650" cy="100" r="3" class="dot" opacity="0.7"/>
   
   <!-- 诗句 -->
-  <text x="400" y="95" class="quote">李白如今已仙去，月在青天几圆缺？</text>
+  <text x="400" y="95" class="quote">人生得意须尽欢，莫使金樽空对月。</text>
   
   <!-- 作者和出处 -->
-  <text x="650" y="150" class="author">— 唐寅《把酒对月歌》</text>
+  <text x="650" y="150" class="author">— 李白《将进酒》</text>
 </svg>
