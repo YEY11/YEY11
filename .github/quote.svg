@@ -43,8 +43,8 @@
   <circle cx="650" cy="100" r="3" class="dot" opacity="0.7"/>
   
   <!-- 诗句 -->
-  <text x="400" y="95" class="quote">危楼高百尺，手可摘星辰。</text>
+  <text x="400" y="95" class="quote">流光容易把人抛，红了樱桃，绿了芭蕉。</text>
   
   <!-- 作者和出处 -->
-  <text x="650" y="150" class="author">— 李白《夜宿山寺》</text>
+  <text x="650" y="150" class="author">— 蒋捷《一剪梅·舟过吴江》</text>
 </svg>
