@@ -43,8 +43,8 @@
   <circle cx="650" cy="100" r="3" class="dot" opacity="0.7"/>
   
   <!-- 诗句 -->
-  <text x="400" y="95" class="quote">疏影横斜水清浅，暗香浮动月黄昏。</text>
+  <text x="400" y="95" class="quote">墙外行人，墙里佳人笑。</text>
   
   <!-- 作者和出处 -->
-  <text x="650" y="150" class="author">— 林逋《山园小梅·其一》</text>
+  <text x="650" y="150" class="author">— 苏轼《蝶恋花·春景》</text>
 </svg>
