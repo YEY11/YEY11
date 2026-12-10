@@ -43,8 +43,8 @@
   <circle cx="650" cy="100" r="3" class="dot" opacity="0.7"/>
   
   <!-- 诗句 -->
-  <text x="400" y="95" class="quote">不要说我们一无所有，我们要做天下的主人！</text>
+  <text x="400" y="95" class="quote">以人言善我，必以人言罪我。</text>
   
   <!-- 作者和出处 -->
-  <text x="650" y="150" class="author">— 欧仁·鲍狄埃《国际歌》</text>
+  <text x="650" y="150" class="author">— 韩非《韩非子·说林上》</text>
 </svg>
