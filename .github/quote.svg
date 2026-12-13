@@ -43,8 +43,8 @@
   <circle cx="650" cy="100" r="3" class="dot" opacity="0.7"/>
   
   <!-- 诗句 -->
-  <text x="400" y="95" class="quote">恨君不似江楼月，南北东西，南北东西，只有相随无别离。</text>
+  <text x="400" y="95" class="quote">桃之夭夭，灼灼其华。</text>
   
   <!-- 作者和出处 -->
-  <text x="650" y="150" class="author">— 吕本中《采桑子·恨君不似江楼月》</text>
+  <text x="650" y="150" class="author">— 佚名《诗经·周南·桃夭》</text>
 </svg>
