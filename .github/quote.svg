@@ -43,8 +43,8 @@
   <circle cx="650" cy="100" r="3" class="dot" opacity="0.7"/>
   
   <!-- 诗句 -->
-  <text x="400" y="95" class="quote">不愿勾起相思，不敢出门看月；偏偏月进窗来，害我相思一夜。</text>
+  <text x="400" y="95" class="quote">相思一夜梅花发，忽到窗前疑是君。</text>
   
   <!-- 作者和出处 -->
-  <text x="650" y="150" class="author">— 胡适《也是微云》</text>
+  <text x="650" y="150" class="author">— 卢仝《有所思》</text>
 </svg>
