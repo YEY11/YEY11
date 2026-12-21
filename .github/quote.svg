@@ -43,8 +43,8 @@
   <circle cx="650" cy="100" r="3" class="dot" opacity="0.7"/>
   
   <!-- 诗句 -->
-  <text x="400" y="95" class="quote">相思相望不相亲，天为谁春。</text>
+  <text x="400" y="95" class="quote">我住长江头，君住长江尾。</text>
   
   <!-- 作者和出处 -->
-  <text x="650" y="150" class="author">— 纳兰性德《画堂春·一生一代一双人》</text>
+  <text x="650" y="150" class="author">— 李之仪《卜算子·我住长江头》</text>
 </svg>
